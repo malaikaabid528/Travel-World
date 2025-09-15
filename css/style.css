@@ -184,6 +184,7 @@ h1, h2, h3{
 }
 .box{
     width: 33.33333%;
+    height: 100%;
     float: left;
     padding: 2rem;
     text-align: center;
@@ -222,7 +223,8 @@ h1, h2, h3{
 
 /* -------------------- about wrapper ------------------ */
 .about-wrapper{
-    text-align: center;
+    /* text-align: center; */
+    margin-left: 8rem;
     margin-top: 2rem;
     color: #555;
     font-weight: 600;
@@ -403,7 +405,7 @@ h1, h2, h3{
      clear: both;
 }
 
-/* ########################### media queries ###########################  */
+/* ##################################### media queries ##########################################  */
 @media(max-width:500px){
     html{
         font-size: 50%;
@@ -447,6 +449,13 @@ h1, h2, h3{
     box-shadow: none;
     }
     /* ---------------------- about apge ------------------- */
+    .about-wrapper{
+          margin-left:0;
+    }
+    .about-wrapper .left,
+    .about-wrapper .right{
+        padding-left: 1rem;
+    }
     .b-left, .b-right{
         float: none;
         width: 100%;
@@ -465,7 +474,17 @@ h1, h2, h3{
             height: auto;
     }
 }
-            /* ############################ query2 ########################## */
+/* ----------------------------------- exceptional query------------------------------------ */
+@media(min-width:501px) and (max-width:600px){
+       .about-wrapper{
+          margin-left:0;
+    }
+    .about-wrapper .left,
+    .about-wrapper .right{
+        padding-left: 1rem;
+    }
+}
+            /* ################################ query2 ################################### */
 @media(min-width:501px) and (max-width:768px){
     html{
         font-size: 8px;
@@ -530,7 +549,7 @@ h1, h2, h3{
             height: auto;
     }
 }
-       /* ####################### query 3 ######################## */
+       /* #################################### query 3 #################################### */
 @media(min-width:769px) and (max-width: 1200px){
     html{
         font-size: 56.25%;
@@ -538,8 +557,11 @@ h1, h2, h3{
     .row .text-box h2{
         font-size: 2.2rem;
     }
+    .feature .wrapper .box{
+        height: 100%;
+    }
 }
-       /* ###################### query 4 ##################### */
+       /* ############################### query 4 ################################## */
 @media(orientation: landscape) and (max-height: 500px){
     .header{
         height: 70vmax;
